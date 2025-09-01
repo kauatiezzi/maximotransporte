@@ -1,4 +1,4 @@
-# Estudo de Caso: Plataforma de Gestão de Fretamento Web – Máximo Transporte
+Plataforma de Gestão de Fretamento Web – Máximo Transporte
 
 ![Status do Projeto](https://img.shields.io/badge/status-concluído-brightgreen)
 ![PHP](https://img.shields.io/badge/PHP-8.x-blue)
